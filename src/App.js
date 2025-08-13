@@ -20,7 +20,7 @@ function TypingEffect() {
   const [text, setText] = useState("");
   const [phraseIndex, setPhraseIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
-  const [speed, setSpeed] = useState(90);
+  const [speed, setSpeed] = useState(150);
 
   useEffect(() => {
     const currentPhrase = phrases[phraseIndex];
